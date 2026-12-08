@@ -1,65 +1,45 @@
-# Hi, I'm Mostafa Dkrory 👋
+<div>
+  <a href="https://www.linkedin.com/in/mostafadkrory">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/header-narrow.svg">
+      <img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/header.svg" width="100%" alt="Mostafa Dkrory, QA &amp; Automation Engineer in Cairo, Egypt. A passing test run: automates UI tests with Selenium WebDriver, TestNG and Cucumber; automates API tests with REST Assured and Postman; load-tests services with Apache JMeter; builds CI/CD test pipelines with Jenkins and Allure; ISTQB certified in Foundation, Mobile and Performance testing.">
+    </picture>
+  </a>
+</div>
 
-**QA & Automation Engineer** · Cairo, Egypt (UTC+2) · ISTQB certified
+I build the test automation that lets teams ship with confidence. I'm a **Senior QA Engineer at Rabbit Mart**, an e-commerce platform, where I work on the CI/CD test pipeline, API test automation and performance testing.
 
-I build the test automation that lets teams ship with confidence: CI/CD test pipelines, UI and API automation, and performance testing.
+**Open to QA automation roles**, remote or with relocation. Cairo time (UTC+2) overlaps easily with EU and Gulf working hours.
 
-I'm currently a **Senior QA Engineer at Rabbit Mart**, an e-commerce platform, where I work on the CI/CD test pipeline, API test automation (Java, REST Assured, Cucumber) and performance testing with Apache JMeter.
+### Projects
 
-> 🔎 **Open to QA automation roles**, remote or with relocation. Cairo time overlaps easily with EU and Gulf working hours.
+<a href="https://github.com/Mostafa-Dkrory/NopCommerce"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/project-nopcommerce.svg" alt="NopCommerce: an e-commerce store tested end to end, from registration and login to search, wishlist, cart and checkout, built on page objects. Java, Selenium, TestNG, Allure."></a> <a href="https://github.com/Mostafa-Dkrory/Restful-Booker_API-Testing"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/project-restful-booker.svg" alt="Restful-Booker API: token auth, then create, read, update, partial update and delete, with negative cases for invalid and deleted bookings. Java, REST Assured, TestNG."></a>
+<a href="https://github.com/Mostafa-Dkrory/Amazon_SeleniumAutomation"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/project-amazon.svg" alt="Amazon UI automation: search, filters, Today's Deals and add-to-cart flows, built on page objects. Java, Selenium, TestNG, Allure."></a> <a href="https://github.com/Mostafa-Dkrory/Mostafa-Dkrory/blob/master/Any.Do%20App%20-%20Manual%20Testing.xlsx"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/project-anydo.svg" alt="Any.Do app testing: 80+ test cases and 20+ bug reports for a cross-platform task app on iOS and Android."></a>
 
-## Tools I work with
+<sub>Also in this repo: [SauceDemo login tests](https://github.com/Mostafa-Dkrory/Mostafa-Dkrory/tree/master/SauceDemo) with Java, Selenium WebDriver, TestNG and Allure.</sub>
 
-**UI automation**<br>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Selenium WebDriver](https://img.shields.io/badge/Selenium%20WebDriver-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-B3261E?style=flat-square)
-![Cucumber](https://img.shields.io/badge/Cucumber%20%2F%20Gherkin-23D96C?style=flat-square&logo=cucumber&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+### Stack
 
-**API and data**<br>
-![REST Assured](https://img.shields.io/badge/REST%20Assured-5A9E4B?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+<div>
+  <a href="https://github.com/Mostafa-Dkrory?tab=repositories">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/stack-narrow.svg">
+      <img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/stack.svg" width="100%" alt="Tools. UI automation: Java, Selenium WebDriver, TestNG, Cucumber and Gherkin, Cypress. API and data: REST Assured, Postman, SQL. Performance: Apache JMeter. CI/CD and reports: Jenkins, Allure, Git. Process: Jira, TestRail, Agile and Scrum.">
+    </picture>
+  </a>
+</div>
 
-**Performance**<br>
-![Apache JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+### Experience and certifications
 
-**CI/CD, reporting and process**<br>
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure%20Report-7B4CB4?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+<div>
+  <a href="https://www.linkedin.com/in/mostafadkrory">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/history-narrow.svg">
+      <img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/history.svg" width="100%" alt="Newest first. Mar 2026: ISTQB Performance Testing. Dec 2025: ISTQB Mobile Application Testing. Apr 2025 to now: Senior QA Engineer I at Rabbit Mart. Jul 2024 to Apr 2025: QA &amp; Automation Engineer at Unifonic. May to Jun 2024: Software Testing Engineer at Vultara. Mar 2024: ISTQB Foundation Level. 2023 to 2024: Software Testing scholarship at ITI. 2018 to 2022: BSc Computer Science at Fayoum University.">
+    </picture>
+  </a>
+</div>
 
-## Projects
+### Get in touch
 
-| Project | What it tests | Stack |
-|---|---|---|
-| [NopCommerce](https://github.com/Mostafa-Dkrory/NopCommerce) | An open-source e-commerce store: registration, login, search, categories, wishlist, cart and checkout, plus an end-to-end purchase flow | Java · Selenium WebDriver · TestNG · Page Object Model · Allure |
-| [Restful-Booker API Testing](https://github.com/Mostafa-Dkrory/Restful-Booker_API-Testing) | A hotel booking REST API: token auth, then create, read, update, partial update and delete, with positive and negative cases | Java · REST Assured · TestNG |
-| [Amazon Selenium Automation](https://github.com/Mostafa-Dkrory/Amazon_SeleniumAutomation) | Amazon search, filters, Today's Deals and add-to-cart flows | Java · Selenium WebDriver · TestNG · Allure |
-| [SauceDemo](https://github.com/Mostafa-Dkrory/Mostafa-Dkrory/tree/master/SauceDemo) | Login test suite for the SauceDemo store | Java · Selenium WebDriver · TestNG · Allure |
-| [Any.Do manual testing](https://github.com/Mostafa-Dkrory/Mostafa-Dkrory/blob/master/Any.Do%20App%20-%20Manual%20Testing.xlsx) | 80+ test cases and 20+ bug reports for a cross-platform task app on iOS and Android | Test design · Mobile testing |
-
-## Certifications
-
-- ISTQB Certified Tester Foundation Level · 2024
-- ISTQB Mobile Application Testing · 2025
-- ISTQB Performance Testing · 2026
-
-## Experience
-
-| When | Role | Company |
-|---|---|---|
-| 2025 – now | Senior QA Engineer I | Rabbit Mart · e-commerce |
-| 2024 – 2025 | QA & Automation Engineer | Unifonic · CPaaS / SaaS |
-| 2024 | Software Testing Engineer | Vultara · automotive cybersecurity |
-
-**Education:** BSc Computer Science, Fayoum University · Software Testing scholarship, ITI
-
-## Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mostafadkrory)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mdkrory0@gmail.com)
-
-mdkrory0@gmail.com · [linkedin.com/in/mostafadkrory](https://www.linkedin.com/in/mostafadkrory)
+<a href="mailto:mdkrory0@gmail.com"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-email.svg" height="44" alt="Email: mdkrory0@gmail.com"></a> <a href="https://www.linkedin.com/in/mostafadkrory"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-linkedin.svg" height="44" alt="LinkedIn: in/mostafadkrory"></a>
