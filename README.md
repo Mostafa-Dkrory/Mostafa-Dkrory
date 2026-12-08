@@ -1,5 +1,5 @@
 <div>
-  <a href="https://www.linkedin.com/in/mostafadkrory">
+  <a href="https://mostafa-dkrory.github.io/">
     <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/header-narrow-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/header-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/header-dark.svg"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/header-light.svg" width="100%" alt="Mostafa Dkrory, QA &amp; Automation Engineer in Cairo, Egypt. A passing test run: automates UI tests with Selenium WebDriver, TestNG and Cucumber; automates API tests with REST Assured and Postman; load-tests services with Apache JMeter; builds CI/CD test pipelines with Jenkins and Allure; ISTQB certified in Foundation, Mobile and Performance testing."></picture>
   </a>
 </div>
@@ -7,6 +7,8 @@
 I build the test automation that lets teams ship with confidence. I'm a **Senior QA Engineer at Rabbit Mart**, an e-commerce platform, where I work on the CI/CD test pipeline, API test automation and performance testing.
 
 **Open to QA automation roles**, remote or with relocation. Cairo time (UTC+2) overlaps easily with EU and Gulf working hours.
+
+Case studies, projects and my CV are on my portfolio: **[mostafa-dkrory.github.io](https://mostafa-dkrory.github.io/)**
 
 ### Projects
 
@@ -38,6 +40,7 @@ I build the test automation that lets teams ship with confidence. I'm a **Senior
 ### Get in touch
 
 <div>
+  <a href="https://mostafa-dkrory.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-portfolio-light.svg" height="44" alt="Portfolio: mostafa-dkrory.github.io"></picture></a>
   <a href="mailto:mdkrory0@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-email-dark.svg"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-email-light.svg" height="44" alt="Email: mdkrory0@gmail.com"></picture></a>
   <a href="https://www.linkedin.com/in/mostafadkrory"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Mostafa-Dkrory/Mostafa-Dkrory/master/profile/contact-linkedin-light.svg" height="44" alt="LinkedIn: in/mostafadkrory"></picture></a>
 </div>

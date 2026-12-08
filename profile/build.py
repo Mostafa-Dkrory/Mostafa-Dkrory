@@ -319,6 +319,7 @@ def build():
         files = {"header": header(), "header-narrow": header_narrow(),
                  "stack": stack(), "stack-narrow": stack_narrow(),
                  "history": history(), "history-narrow": history_narrow(),
+                 "contact-portfolio": contact("portfolio", "mostafa-dkrory.github.io"),
                  "contact-email": contact("email", "mdkrory0@gmail.com"),
                  "contact-linkedin": contact("linkedin", "in/mostafadkrory")}
         for name, path, kind, title, desc, tools in PROJECTS:
