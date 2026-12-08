@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="504" viewBox="0 0 420 504" role="img" aria-label="Mostafa Dkrory, QA &amp; Automation Engineer in Cairo, Egypt">
+<title>Mostafa Dkrory, QA &amp; Automation Engineer in Cairo, Egypt</title>
+<style><![CDATA[
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@keyframes on { from { opacity: 0; } to { opacity: 1; } }
+@keyframes off { from { opacity: 1; } to { opacity: 0; } }
+@keyframes lit { from { fill: #818b98; } to { fill: #1f2328; } }
+.ok, .done { animation: on .3s ease-out both; }
+.wait { opacity: 0; animation: off .2s ease-out both; }
+.act { fill: #1f2328; animation: lit .3s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+]]></style>
+<clipPath id="c"><rect width="420" height="504" rx="12"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="420" height="504" fill="#f6f8fa"/>
+<rect width="420" height="44" fill="#eaeef2"/>
+<line x1="0" y1="44.5" x2="420" y2="44.5" stroke="#d1d9e0"/>
+</g>
+<rect x=".5" y=".5" width="419" height="503" rx="12" fill="none" stroke="#d1d9e0"/>
+<text class="mono" x="18" y="27" font-size="13" fill="#59636e">profile.spec</text>
+<g class="wait" style="animation-delay:3.0500000000000003s"><rect x="304" y="11" width="100" height="22" rx="11" fill="#9a6700"/><text class="mono" x="354" y="26.5" font-size="12.5" fill="#fff" text-anchor="middle">running</text></g>
+<g class="done" style="animation-delay:3.0500000000000003s"><rect x="304" y="11" width="100" height="22" rx="11" fill="#1f883d"/><text class="mono" x="354" y="26.5" font-size="12.5" fill="#fff" text-anchor="middle">✓ passed</text></g>
+<text class="sans" x="20" y="96" font-size="36" font-weight="700" fill="#1f2328">Mostafa Dkrory</text>
+<text class="sans" x="21" y="128" font-size="17" fill="#59636e">QA &amp; Automation Engineer</text>
+<text class="sans" x="21" y="152" font-size="17" fill="#59636e">in Cairo, Egypt</text>
+<line x1="20" y1="174.5" x2="400" y2="174.5" stroke="#d1d9e0"/>
+<text class="mono wait" x="21" y="202" font-size="16" fill="#818b98" style="animation-delay:0.6s">○</text>
+<text class="mono ok" x="21" y="202" font-size="16" fill="#1a7f37" style="animation-delay:0.6s">✓</text>
+<text class="mono act" x="45" y="202" font-size="16" style="animation-delay:0.6s">automates UI tests</text>
+<text class="mono" x="45" y="223" font-size="13.5" fill="#59636e">Selenium WebDriver, TestNG, Cucumber</text>
+<text class="mono wait" x="21" y="252" font-size="16" fill="#818b98" style="animation-delay:1.05s">○</text>
+<text class="mono ok" x="21" y="252" font-size="16" fill="#1a7f37" style="animation-delay:1.05s">✓</text>
+<text class="mono act" x="45" y="252" font-size="16" style="animation-delay:1.05s">automates API tests</text>
+<text class="mono" x="45" y="273" font-size="13.5" fill="#59636e">REST Assured, Postman</text>
+<text class="mono wait" x="21" y="302" font-size="16" fill="#818b98" style="animation-delay:1.5s">○</text>
+<text class="mono ok" x="21" y="302" font-size="16" fill="#1a7f37" style="animation-delay:1.5s">✓</text>
+<text class="mono act" x="45" y="302" font-size="16" style="animation-delay:1.5s">load-tests services</text>
+<text class="mono" x="45" y="323" font-size="13.5" fill="#59636e">Apache JMeter</text>
+<text class="mono wait" x="21" y="352" font-size="16" fill="#818b98" style="animation-delay:1.9500000000000002s">○</text>
+<text class="mono ok" x="21" y="352" font-size="16" fill="#1a7f37" style="animation-delay:1.9500000000000002s">✓</text>
+<text class="mono act" x="45" y="352" font-size="16" style="animation-delay:1.9500000000000002s">builds CI/CD test pipelines</text>
+<text class="mono" x="45" y="373" font-size="13.5" fill="#59636e">Jenkins, Allure</text>
+<text class="mono wait" x="21" y="402" font-size="16" fill="#818b98" style="animation-delay:2.4s">○</text>
+<text class="mono ok" x="21" y="402" font-size="16" fill="#1a7f37" style="animation-delay:2.4s">✓</text>
+<text class="mono act" x="45" y="402" font-size="16" style="animation-delay:2.4s">is ISTQB certified</text>
+<text class="mono" x="45" y="423" font-size="13.5" fill="#59636e">Foundation, Mobile, Performance</text>
+<g class="done" style="animation-delay:3.0500000000000003s">
+<text class="mono" x="21" y="454" font-size="13" fill="#59636e">Tests run: 5, Failures: 0</text>
+<text class="mono" x="400" y="454" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="end">BUILD SUCCESS</text>
+</g>
+</svg>

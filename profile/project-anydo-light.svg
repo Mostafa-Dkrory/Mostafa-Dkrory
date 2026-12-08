@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="214" viewBox="0 0 416 214" role="img" aria-label="Any.Do app testing: A cross-platform task app with calendar sync, reminders and shared lists: 80+ test cases and 20+ bug reports on iOS and Android. Tools: Test design, iOS, Android, Bug reports.">
+<title>Any.Do app testing: A cross-platform task app with calendar sync, reminders and shared lists: 80+ test cases and 20+ bug reports on iOS and Android. Tools: Test design, iOS, Android, Bug reports.</title>
+<style><![CDATA[
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+]]></style>
+<clipPath id="c"><rect width="416" height="214" rx="12"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="416" height="214" fill="#f6f8fa"/>
+</g>
+<rect x=".5" y=".5" width="415" height="213" rx="12" fill="none" stroke="#d1d9e0"/>
+<text class="mono" x="22" y="34" font-size="12.5" fill="#59636e">Any.Do App - Manual Testing.xlsx</text>
+<rect x="330.1" y="18" width="63.9" height="24" rx="12" fill="none" stroke="#d1d9e0"/>
+<text class="mono" x="362.0" y="34" font-size="12" fill="#59636e" text-anchor="middle">mobile</text>
+<text class="sans" x="22" y="78" font-size="22" font-weight="700" fill="#1f2328">Any.Do app testing</text>
+<text class="sans" x="22" y="106" font-size="14.5" fill="#59636e">A cross-platform task app with calendar sync,</text>
+<text class="sans" x="22" y="127" font-size="14.5" fill="#59636e">reminders and shared lists: 80+ test cases and</text>
+<text class="sans" x="22" y="148" font-size="14.5" fill="#59636e">20+ bug reports on iOS and Android.</text>
+<rect x="22.0" y="166" width="106.5" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="35.0" cy="179" r="4" fill="#59636e"/><text class="mono" x="44.0" y="183.5" font-size="12" fill="#1f2328">Test design</text>
+<rect x="136.5" y="166" width="48.0" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="149.5" cy="179" r="4" fill="#a2aaad"/><text class="mono" x="158.5" y="183.5" font-size="12" fill="#1f2328">iOS</text>
+<rect x="192.5" y="166" width="77.2" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="205.5" cy="179" r="4" fill="#3ddc84"/><text class="mono" x="214.5" y="183.5" font-size="12" fill="#1f2328">Android</text>
+<rect x="277.7" y="166" width="106.5" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="290.7" cy="179" r="4" fill="#f85149"/><text class="mono" x="299.7" y="183.5" font-size="12" fill="#1f2328">Bug reports</text>
+</svg>

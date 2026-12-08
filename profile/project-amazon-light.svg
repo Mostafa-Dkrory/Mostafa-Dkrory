@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="214" viewBox="0 0 416 214" role="img" aria-label="Amazon UI automation: Search, filters, Today&#x27;s Deals and add-to-cart flows on Amazon, built on page objects. Tools: Java, Selenium, TestNG, Allure.">
+<title>Amazon UI automation: Search, filters, Today&#x27;s Deals and add-to-cart flows on Amazon, built on page objects. Tools: Java, Selenium, TestNG, Allure.</title>
+<style><![CDATA[
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+]]></style>
+<clipPath id="c"><rect width="416" height="214" rx="12"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="416" height="214" fill="#f6f8fa"/>
+</g>
+<rect x=".5" y=".5" width="415" height="213" rx="12" fill="none" stroke="#d1d9e0"/>
+<text class="mono" x="22" y="34" font-size="12.5" fill="#59636e">Mostafa-Dkrory/Amazon_SeleniumAu…</text>
+<rect x="330.1" y="18" width="63.9" height="24" rx="12" fill="none" stroke="#d1d9e0"/>
+<text class="mono" x="362.0" y="34" font-size="12" fill="#59636e" text-anchor="middle">web UI</text>
+<text class="sans" x="22" y="78" font-size="22" font-weight="700" fill="#1f2328">Amazon UI automation</text>
+<text class="sans" x="22" y="106" font-size="14.5" fill="#59636e">Search, filters, Today&#x27;s Deals and add-to-cart</text>
+<text class="sans" x="22" y="127" font-size="14.5" fill="#59636e">flows on Amazon, built on page objects.</text>
+<rect x="22.0" y="166" width="55.3" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="35.0" cy="179" r="4" fill="#b07219"/><text class="mono" x="44.0" y="183.5" font-size="12" fill="#1f2328">Java</text>
+<rect x="85.3" y="166" width="84.6" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="98.3" cy="179" r="4" fill="#43b02a"/><text class="mono" x="107.3" y="183.5" font-size="12" fill="#1f2328">Selenium</text>
+<rect x="177.8" y="166" width="69.9" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="190.8" cy="179" r="4" fill="#cd6155"/><text class="mono" x="199.8" y="183.5" font-size="12" fill="#1f2328">TestNG</text>
+<rect x="255.8" y="166" width="69.9" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="268.8" cy="179" r="4" fill="#a371f7"/><text class="mono" x="277.8" y="183.5" font-size="12" fill="#1f2328">Allure</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="436" viewBox="0 0 420 436" role="img" aria-label="Tools. UI automation: Java, Selenium WebDriver, TestNG, Cucumber / Gherkin, Cypress. API and data: REST Assured, Postman, SQL. Performance: Apache JMeter. CI/CD and reports: Jenkins, Allure, Git. Process: Jira, TestRail, Agile / Scrum.">
+<title>Tools. UI automation: Java, Selenium WebDriver, TestNG, Cucumber / Gherkin, Cypress. API and data: REST Assured, Postman, SQL. Performance: Apache JMeter. CI/CD and reports: Jenkins, Allure, Git. Process: Jira, TestRail, Agile / Scrum.</title>
+<style><![CDATA[
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+]]></style>
+<clipPath id="c"><rect width="420" height="436" rx="12"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="420" height="436" fill="#f6f8fa"/>
+<rect width="420" height="44" fill="#eaeef2"/>
+<line x1="0" y1="44.5" x2="420" y2="44.5" stroke="#d1d9e0"/>
+</g>
+<rect x=".5" y=".5" width="419" height="435" rx="12" fill="none" stroke="#d1d9e0"/>
+<text class="mono" x="18" y="27" font-size="13" fill="#59636e">stack</text>
+<text class="mono" x="20" y="74" font-size="13" fill="#59636e">UI automation</text>
+<rect x="20.0" y="84" width="57.7" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="33.0" cy="97" r="4" fill="#b07219"/><text class="mono" x="42.0" y="101.5" font-size="13" fill="#1f2328">Java</text>
+<rect x="85.7" y="84" width="168.7" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="98.7" cy="97" r="4" fill="#43b02a"/><text class="mono" x="107.7" y="101.5" font-size="13" fill="#1f2328">Selenium WebDriver</text>
+<rect x="262.5" y="84" width="73.6" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="275.5" cy="97" r="4" fill="#cd6155"/><text class="mono" x="284.5" y="101.5" font-size="13" fill="#1f2328">TestNG</text>
+<rect x="20.0" y="118" width="168.7" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="33.0" cy="131" r="4" fill="#23d96c"/><text class="mono" x="42.0" y="135.5" font-size="13" fill="#1f2328">Cucumber / Gherkin</text>
+<rect x="196.7" y="118" width="81.5" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="209.7" cy="131" r="4" fill="#69d3a7"/><text class="mono" x="218.7" y="135.5" font-size="13" fill="#1f2328">Cypress</text>
+<text class="mono" x="20" y="176" font-size="13" fill="#59636e">API and data</text>
+<rect x="20.0" y="186" width="121.2" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="33.0" cy="199" r="4" fill="#5a9e4b"/><text class="mono" x="42.0" y="203.5" font-size="13" fill="#1f2328">REST Assured</text>
+<rect x="149.2" y="186" width="81.5" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="162.2" cy="199" r="4" fill="#ff6c37"/><text class="mono" x="171.2" y="203.5" font-size="13" fill="#1f2328">Postman</text>
+<rect x="238.7" y="186" width="49.8" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="251.7" cy="199" r="4" fill="#e38c00"/><text class="mono" x="260.7" y="203.5" font-size="13" fill="#1f2328">SQL</text>
+<text class="mono" x="20" y="244" font-size="13" fill="#59636e">Performance</text>
+<rect x="20.0" y="254" width="129.1" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="33.0" cy="267" r="4" fill="#d22128"/><text class="mono" x="42.0" y="271.5" font-size="13" fill="#1f2328">Apache JMeter</text>
+<text class="mono" x="20" y="312" font-size="13" fill="#59636e">CI/CD and reports</text>
+<rect x="20.0" y="322" width="81.5" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="33.0" cy="335" r="4" fill="#d24939"/><text class="mono" x="42.0" y="339.5" font-size="13" fill="#1f2328">Jenkins</text>
+<rect x="109.5" y="322" width="73.6" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="122.5" cy="335" r="4" fill="#a371f7"/><text class="mono" x="131.5" y="339.5" font-size="13" fill="#1f2328">Allure</text>
+<rect x="191.1" y="322" width="49.8" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="204.1" cy="335" r="4" fill="#f05032"/><text class="mono" x="213.1" y="339.5" font-size="13" fill="#1f2328">Git</text>
+<text class="mono" x="20" y="380" font-size="13" fill="#59636e">Process</text>
+<rect x="20.0" y="390" width="57.7" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="33.0" cy="403" r="4" fill="#2684ff"/><text class="mono" x="42.0" y="407.5" font-size="13" fill="#1f2328">Jira</text>
+<rect x="85.7" y="390" width="89.4" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="98.7" cy="403" r="4" fill="#65c179"/><text class="mono" x="107.7" y="407.5" font-size="13" fill="#1f2328">TestRail</text>
+<rect x="183.2" y="390" width="129.1" height="26" rx="6" fill="#ffffff" stroke="#d1d9e0"/><circle cx="196.2" cy="403" r="4" fill="#59636e"/><text class="mono" x="205.2" y="407.5" font-size="13" fill="#1f2328">Agile / Scrum</text>
+</svg>
